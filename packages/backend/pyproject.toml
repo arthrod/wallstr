@@ -82,7 +82,7 @@ unstructured-inference = "^0.8.7"
 weaviate-client = "^4.10.4"
 langchain-ollama = "^0.2.3"
 pdf2image = "^1.17.0"
-pillow = "^11.1.0"
+pillow = ">=11.1,<13.0"
 ruamel-yaml = "^0.18.10"
 replicate = "0.34.2"
 
